@@ -6,10 +6,9 @@ import zipfile
 
 
 def main():
-    years = [2025]
+    years = [x for x in range(1947, 2026)] # range is exclusive -> LESS THAN 2026
 
     fetch_retrosheet_data_by_years(years)
-
 
 
 def fetch_retrosheet_data_by_years(years):
